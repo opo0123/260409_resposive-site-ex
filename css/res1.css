@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+.inner {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* 테블릿 */
+@media (max-width: 768px) {
+  .gnb {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    text-align: center;
+    background-color: #fff;
+    z-index: 999;
+  }
+  .gnb li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  /* js 클릭했을 때 class 추가 */
+  /* gnb의 class가 on이면 */
+  .gnb.on{
+    display: block;
+  }
+
+  .menu-btn {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  /* 비주얼 */
+  .visual {
+    aspect-ratio: 1/1;
+  }
+  .pc-visual {
+    display: none;
+  }
+  .tablet-visual {
+    display: block;
+  }
+
+  /* 상품 */
+  .product-list li {
+    width: calc((100% - 40px) / 3);
+  }
+
+  /* 하단 */
+  .footer .inner {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* 모바일 */
+@media (max-width: 480px) {
+  /* 상품 */
+  .product-list li {
+    width: calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 390px) {
+  /* 상품 */
+  .product-list li {
+    width: 100%;
+  }
+}

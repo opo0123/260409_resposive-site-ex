@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+.inner {
+  max-width: 1200px;
+  width: 95%;
+  height: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: aliceblue; */
+}
+
+/* header */
+.header {
+  width: 100%;
+  height: 80px;
+  background-color: rgb(236, 243, 255);
+}
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+}
+/* pc 메뉴 */
+.nav-menu {
+  display: flex;
+}
+.nav-menu li a {
+  padding: 8px 16px;
+}
+
+/* 회원가입 */
+.auth-icons {
+  max-width: 240px;
+  min-width: 237px;
+  width: 20%;
+  display: flex;
+  align-items: center;
+  gap: 3%;
+  white-space: nowrap;
+}
+.auth-icon {
+  width: calc(100% / 2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  font-weight: 500;
+  border-radius: 5px;
+}
+.icon {
+  width: 16px;
+}
+.login-icon {
+  border: 2px solid #0072ff;
+  color: #0072ff;
+  background-color: transparent;
+}
+.signup-icon {
+  border: 2px solid #0072ff;
+  color: #fff;
+  background-color: #0072ff;
+}
+
+/* 햄버거 메뉴 버튼 */
+.hamburger {
+  /* display: flex; */
+  flex-direction: column;
+  gap: 5px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+}
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  /* border: 2px; */
+  background-color: #333;
+}
+
+/* mobile 사이드 메뉴 */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: -300px;
+  width: 300px;
+  height: 100vh;
+  padding: 30px;
+  background-color: #fff;
+  z-index: 9999;
+  transition: all 0.3s;
+}
+.mobile-menu li {
+  border-bottom: 1px solid #eee;
+}
+.mobile-menu li:last-child {
+  border: none;
+}
+.mobile-menu li a {
+  display: block;
+  padding: 18px 0;
+}
+/* js - class 추가 */
+/* .mobile-menu가 .active가 되면 js 명령 실행 */
+.mobile-menu.active {
+  left: 0;
+}
+
+/* 배경 */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s;
+}
+/* js - class 추가 */
+/* .overlay가 .active가 되면 js 명령 실행 */
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .nav-menu,
+  .auth-icons {
+    display: none;
+  }
+  .hamburger {
+    /* 위에서 flex 사용해서 block 대신 flex */
+    display: flex;
+  }
+  
+  /* 햄버거 바가 .active가 되면 X로 변경 */
+  .hamburger.active span:first-child {
+    transform: rotate(-45deg) translate(-5px, 6px);
+  }
+
+  .hamburger.active span:nth-child(2){
+    opacity: 0;
+  }
+  .hamburger.active span:last-child {
+    transform: rotate(45deg) translate(-6px, -5px);
+  }
+}

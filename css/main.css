@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* 공통 영역 */
+.inner {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* 상단 */
+.header {
+  height: 80px;
+  background-color: rgb(250, 236, 214);
+}
+.header .inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+/* 로고 */
+h1 {
+  font-size: clamp(24px, 4vw, 36px);
+}
+/* 메뉴 */
+.gnb {
+  display: flex;
+  gap: 20px;
+}
+/* 햄버거 버튼 - pc에서 숨기기 */
+.menu-btn {
+  display: none;
+}
+
+/* 비주얼 */
+/* pc */
+.visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/1;
+}
+/* 이미지 */
+.visual-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.visual-img img {
+  width: 100%;
+}
+/* 텍스트 */
+.visual-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.visual-txt {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+}
+/* tabet */
+.tablet-visual {
+  display: none;
+}
+
+/* 상품 */
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 50px 0;
+}
+.product-list li {
+  width: calc((100% - 80px) / 5);
+  padding: 40px;
+  background-color: honeydew;
+}
+
+/* 하단 */
+.footer {
+  padding: 50px 0;
+  color: #aaa;
+  background-color: rgb(92, 60, 19);
+}
+.footer .inner {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-middle ul {
+  display: flex;
+  gap: 15px;
+}
+.footer-middle a {
+  color: #aaa;
+}
+.footer-middle p {
+  font-size: 12px;
+  line-height: 2;
+}

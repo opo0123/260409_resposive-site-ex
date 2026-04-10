@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>반응형 예제</title>
+    <!-- css -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/res1.css" />
+  </head>
+  <body>
+    <!-- 전체 레이아웃 -->
+    <div class="wrap">
+      <!-- 상단 -->
+      <header class="header">
+        <div class="inner">
+          <h1>LOGO</h1>
+          <!-- 햄버거 버튼 -->
+          <div class="menu-btn">☰</div>
+          <!-- 메뉴 -->
+          <ul class="gnb">
+            <li><a href="#">메뉴 1</a></li>
+            <li><a href="#">메뉴 2</a></li>
+            <li><a href="#">메뉴 3</a></li>
+            <li><a href="#">메뉴 4</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <!-- 비주얼 -->
+      <section class="visual">
+        <!-- 이미지 -->
+        <div class="visual-img">
+          <!-- pc -->
+          <img src="images/visual2.png" alt="pc" class="pc-visual" />
+          <!-- tablet -->
+          <img src="images/food.png" alt="tablet" class="tablet-visual" />
+        </div>
+        <!-- 텍스트 -->
+        <div class="visual-inner inner">
+          <div class="visual-txt">
+            <h2>WELCOME</h2>
+            <p>햄버거 메뉴 연습🍔🍕</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 상품 -->
+      <main class="main">
+        <div class="inner">
+          <ul class="product-list">
+            <li>상품 1</li>
+            <li>상품 2</li>
+            <li>상품 3</li>
+            <li>상품 4</li>
+            <li>상품 5</li>
+            <li>상품 6</li>
+            <li>상품 7</li>
+            <li>상품 8</li>
+            <li>상품 9</li>
+            <li>상품 10</li>
+          </ul>
+        </div>
+      </main>
+
+      <!-- 하단 -->
+      <footer class="footer">
+        <div class="inner">
+          <div class="footer-top">
+            <h2>LOGO</h2>
+          </div>
+          <div class="footer-middle">
+            <ul>
+              <li><a href="#">회사소개</a></li>
+              |
+              <li><a href="#">이용약관</a></li>
+              |
+              <li><a href="#">개인정보처리방침</a></li>
+            </ul>
+            <p>대구시 중구 123 · 전화: 02-1234-5678 · 이메일: test@test.com</p>
+          </div>
+          <div class="footer-bottom">
+            <p>© 2026 COMPANY</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- js -->
+    <!-- 햄버거바 클릭시 -->
+    <script>
+      const menu_btn = document.querySelector(".menu-btn");
+      const gnb = document.querySelector(".gnb");
+      menu_btn.addEventListener("click", () => {
+        // if (gnb.style.display === "block") {
+        //   gnb.style.display = "none";
+        // } else {
+        //   gnb.style.display = "block";
+        // }
+
+        // gnb를 토글했을 때 classList에 "on"(class)추가
+        gnb.classList.toggle("on");
+      });
+    </script>
+  </body>
+</html>
